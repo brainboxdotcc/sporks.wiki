@@ -1,4 +1,4 @@
-Within the Sporks Dashboard, you can configure your channels to execute javascript, which will be run within a virtual environment.
+Within the Sporks Dashboard, you can configure your channels to execute javascript, which will be run within a virtual environment. To get started with this feature please read the documentation below:
 
 ## Contents
 
