@@ -2,5 +2,5 @@ Within the Sporks Dashboard, you can configure your channels to execute javascri
 
 ## Contents
 
-[[Script Execution Limits|Execution-Limits]
+[[Script Execution Limits|Execution-Limits]]
 
