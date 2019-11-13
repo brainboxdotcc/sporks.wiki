@@ -4,15 +4,17 @@ The following global objects are available at all times within your bot's JavaSc
 
 The message object contains the flollowing fields:
 
-* content
-* edited_timestamp
-* id
-* mention_everyone
-* nonce
-* pinned
-* timestamp
-* tts
-* type
+|field      |   content  |
+|-----------|------------|
+| content   | the content of the message |
+| edited_timestamp | the time the message was last edited |
+| id | the snowflake id of the message |
+| mention_everyone | true if there is an @everyone mention in this message |
+| nonce | a field used to determine if messages have been sent |
+| pinned | true if this message is pinned |
+| timestamp | timestamp of the message
+| tts | true if this is a text-to-speech message |
+| type | message type: Generally all messages received via this API will have a type of 0, meaning a channel message |
 
 ## channel
 
