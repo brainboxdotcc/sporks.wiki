@@ -3,6 +3,9 @@ Within the Sporks Dashboard, you can configure your channels to execute javascri
 ## Contents
 
 [[Script Execution Limits|Execution-Limits]]
+
 [[Global Objects|Global-Objects]]
+
 [[Global Functions|Global-Functions]]
+
 [[Constants|Constants]]
