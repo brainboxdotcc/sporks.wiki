@@ -21,13 +21,6 @@ Responds to !calc and simple math expressions
 
 Responds to !karma <word>, watches for <word>++ and <word>-- to adjust the karma score of that word.
 
-    var arr = message.content.split(' ', 2);
-    if (arr[0] == '!calc') {
-    		if (arr[1].match(/^([-+/*]\d+(\.\d+)?)*/)) {
-    			create_message(CHANNEL_ID, arr[1] + " = " + eval(arr[1]));
-            }
-    }
-
     var arr = message.content.split(' ');
     if (arr[0] == '!karma') {
       var k = load("karma_" + arr[1]);
