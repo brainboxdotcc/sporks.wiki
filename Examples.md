@@ -6,6 +6,17 @@ Here are some example scripts for use in channels:
         create_message(CHANNEL_ID, "@moderators " + author.username + " is swearing again :(");
     }
 
+## A calculator script
+
+Responds to !calc and simple math expressions
+
+    var arr = message.content.split(' ', 2);
+    if (arr[0] == '!calc') {
+    		if (arr[1].match(/^([-+/*]\d+(\.\d+)?)*/)) {
+    			create_message(CHANNEL_ID, arr[1] + " = " + eval(arr[1]));
+            }
+    }
+
 ## A karma script
 
 Responds to !karma <word>, watches for <word>++ and <word>-- to adjust the karma score of that word.
