@@ -1,4 +1,4 @@
-Here are some example scripts for use in channels:
+Here are some example scripts for use in channels. Feel free to directly paste these into the editor and play with them to see how they work.
 
 ## A simple swearword detector
 
