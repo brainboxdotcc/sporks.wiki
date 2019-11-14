@@ -12,3 +12,14 @@ Here are some example scripts for use in channels:
          "color":16711680,
          "description": "This is an embed with a colour"
     });
+
+## A calculator script
+
+Responds to !calc and simple math expressions
+
+    var arr = message.content.split(' ', 2);
+    if (arr[0] == '!calc') {
+    		if (arr[1].match(/^([-+/*]\d+(\.\d+)?)*/)) {
+    			create_message(CHANNEL_ID, arr[1] + " = " + eval(arr[1]));
+            }
+    }
