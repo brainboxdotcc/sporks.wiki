@@ -13,6 +13,8 @@ Conversely, calling `save()` will save a key to the database:
 
     save("last_user_id", someuser.id);
 
+## Saving and loading whole objects
+
 Note that the key/value store is designed to store singular values. If you want to store an object as a value, you should pass it through `JSON.stringify()` to turn it into a string, or when reading it back, use `JSON.parse()`:
 
     save("last_user", JSON.stringify(someuser));
