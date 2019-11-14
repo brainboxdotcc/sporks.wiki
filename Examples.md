@@ -2,25 +2,30 @@ Here are some example scripts for use in channels. Feel free to directly paste t
 
 ## A simple swearword detector
 
+```js
     if (message.content.match(/shit/i)) {
         create_message(CHANNEL_ID, "@moderators " + author.username + " is swearing :(");
     }
+```
 
 ## A calculator script
 
 Responds to !calc and simple math expressions
 
+```js
     var arr = message.content.split(' ', 2);
     if (arr[0] == '!calc') {
     		if (arr[1].match(/^([-+/*]\d+(\.\d+)?)*/)) {
     			create_message(CHANNEL_ID, arr[1] + " = " + eval(arr[1]));
             }
     }
+```
 
 ## A karma script
 
 Responds to !karma <word>, watches for <word>++ and <word>-- to adjust the karma score of that word.
 
+```js
     var arr = message.content.split(' ');
     if (arr[0] == '!karma') {
       var k = load("karma_" + arr[1]);
@@ -50,3 +55,4 @@ Responds to !karma <word>, watches for <word>++ and <word>-- to adjust the karma
         }
       }
     }
+```
