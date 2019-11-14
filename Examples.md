@@ -3,7 +3,7 @@ Here are some example scripts for use in channels:
 ## A simple swearword detector
 
     if (message.content.match(/shit/i)) {
-        create_message(CHANNEL_ID, "@moderators " + author.username + " is swearing again :(");
+        create_message(CHANNEL_ID, "@moderators " + author.username + " is swearing :(");
     }
 
 ## A calculator script
