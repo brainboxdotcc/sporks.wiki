@@ -24,7 +24,7 @@ Please be aware that `load()` and `save()` can be expensive calls in terms of pr
 
 ## Limits
 
-* The `load()` and `save()` methods save your data to a database which has a limit of 100 key/value pairs per guild. This limitation is in place to prevent any one user from taking up all the disk space.
+* The `load()` and `save()` methods save your data to a database which has a limit of 1024 key/value pairs per guild. This limitation is in place to prevent any one user from taking up all the disk space.
 * Each key has a maximum length of 100
 * Each value has a maximum length of 65536 bytes, this may not be equal to the number of characters stored if you are storing any international characters, emoji, etc.
 * Time spent fetching key/value items from the database still counts towards your 10ms CPU quota.
