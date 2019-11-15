@@ -84,10 +84,10 @@ The embed object is a complex object which is well documented on the [discord AP
 
 When given both a key and a value as strings, the bot will save the value to a key/value store, which can later be retrieved using load() with that same key. Each **guild** has its own backing store, which is global to all channels upon that guild, so this provides a mechanism to pass persistent data between events and across channels.
 
-**There is a limit of 100 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
+**There is a limit of 1024 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
 
 ## load(key)
 
 When given a key as a string, attempts to load a value from the key/value store of the guild. If the key does not exist, an undefined value is returned.
 
-**There is a limit of 100 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
+**There is a limit of 1024 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
