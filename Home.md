@@ -1,4 +1,4 @@
-Sporks is a chat bot for [Discord](https://discord.gg) which can learn phrases from within discord servers, and can respond when mentioned. You can also program your own custom responses into the bot as simple javascript. For more information on these functions of the bot please read the documentation below:
+Sporks is a chat bot for [Discord](https://discord.gg) and the flagship instance of this program, which can learn phrases from within discord servers, and can respond when mentioned. You can also program your own custom responses into the bot as simple javascript. For more information on these functions of the bot please read the documentation below:
 
 # Contents
 
