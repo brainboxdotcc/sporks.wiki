@@ -18,7 +18,7 @@ Select the script you want to use from the list and click "Download" as highligh
 
 You may instantly apply the script to your bot on the channel by choosing the "Apply Script" button as shown below. This will return you to the dashboard front page, with the script active and ready for use.
 
-![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_3.png)
+![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_3_N.png)
 
 ## Contributing to codebottle.io
 
