@@ -9,7 +9,7 @@ Sporks is a chat bot for [Discord](https://discord.gg) which can learn phrases f
 * [[Advanced Chat Commands|Advanced-Chat-Commands]]
 * [[Variable Replies|Variables]]
 
-## Scripting
+## Scripting and Automation
 
 ### Non-Programmers, start here
 
