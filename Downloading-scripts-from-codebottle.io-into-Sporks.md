@@ -22,9 +22,11 @@ You may instantly apply the script to your bot on the channel by choosing the "A
 
 ## Contributing to codebottle.io
 
-To contribute a script to [codebottle.io](codebottle.io) you should ensure that when you upload your script, you use the ``discord-sporks`` tag from within the view page:
+To contribute a script to [codebottle.io](codebottle.io) you should ensure that when you upload your script, you use the ``discord-sporks`` tag from within the view page.
 
 ![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_4.png)
+
+You can contribute a script to codebottle.io [using your Github account](https://codebottle.io/signup). Any correctly tagged scripts will instantly be available in the bot's script browser. If you want to offer any support for your script, remember to put your discord details (e.g. an invite to a server) within your script's description.
 
 Remember to check that your script runs and is usable before you submit it to codebottle.io! This is a completely community run system, which succeeds or fails based upon the contributions from you, script developers!
 
