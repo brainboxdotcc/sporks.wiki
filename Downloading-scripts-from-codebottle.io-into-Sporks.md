@@ -12,7 +12,7 @@ Firstly choose a channel from the list of channels on your dashboard and choose 
 
 Select the script you want to use from the list and click "Download" as highlighted on the image below:
 
-![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_2.png)
+![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_2_N.png)
 
 ### Applying the script
 
