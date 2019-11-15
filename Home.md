@@ -4,7 +4,7 @@ Within the Sporks Dashboard, you can configure your channels to execute javascri
 
 ### Non-Programmers, start here
 
-* [[Downloading and contributing new scripts through codebottle.io|Downloading-scripts-from-codebottle.io-into-Sporks]]
+* [[Downloading scripts through codebottle.io|Downloading-scripts-from-codebottle.io-into-Sporks]]
 * [[Help and support|Help-And-Support]]
 
 ### Programmers, start here
