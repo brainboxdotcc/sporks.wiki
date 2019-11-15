@@ -6,7 +6,7 @@ The Sporks dashboard allows you to download scripts others have created from cod
 
 Firstly choose a channel from the list of channels on your dashboard and choose the "Edit JavaScript" button. Within the editor, you will see a "Download Scripts" button as shown below which you should click.
 
-![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_1.png)
+![Downloading scripts from codebottle.io](https://sporks.gg/images/script_download_1_N.png)
 
 ### Choose your script
 
