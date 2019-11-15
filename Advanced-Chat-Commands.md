@@ -4,6 +4,12 @@ If you want Sporks to literally say some text, rather than reformatting it, you 
 
     @Sporks, twitch is <reply> twitch is a streaming service.
 
+## Actions
+
+Actions are replies that the bot will do as if it was performing that action. This is a holdover from the bot's IRC days, where this would actually be the IRC /ME command. In Sporks on Discord, the bot will enclose these types of replies in "*" characters, causing the text to appear in italics. For example:
+
+    @Sporks, hug me is <action> hugs <who>
+
 ## Showing a raw reply
 
 If you want the bot to tell you what is literally defined in the database for a fact you can type
