@@ -1,6 +1,7 @@
 Here are some example scripts for use in channels. Feel free to directly paste these into the editor and play with them to see how they work.
 
-Remember that you don't need to copy and paste scripts into sporks, many scripts are available on [codebottle.io](https://codebottle.io) and can be downloaded directly into the bot
+**Remember that you don't need to copy and paste scripts into sporks, many scripts are available on [codebottle.io](https://codebottle.io) and can be [[downloaded directly into the bot
+|Downloading-scripts-from-codebottle.io-into-Sporks]] with no programming knowledge required.**
 
 ## A simple swearword detector
 
