@@ -7,5 +7,6 @@ All scripts you run within Sporks have the following limitations which are put i
 * Only channels may be messaged, direct message to user is not supported
 * The @everyone and @here tags will be rendered ineffective before sending to a channel.
 * Storage via the ``save()`` and ``load()`` functions is restricted to 1024 key/value pairs per guild
+* overly complex (abusive or accidentally broken) regular expressions may be subject to other limits and may return early as a non-match.
 
 Upon reaching any of these limits the execution of the script event will stop at the point where the limit was breached, and a range error will be raised, which can be viewed on the dashboard.
