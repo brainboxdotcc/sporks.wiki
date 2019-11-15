@@ -1,0 +1,35 @@
+## Teaching Sporks a new Phrase
+
+The bot will learn from discord servers via declarative statements. e.g. if you say 
+
+    twitch is playing up again
+
+then Sporks will learn this and put it into his database, so that if someone else later on asks about twitch by stating,
+
+    @Sporks, twitch?
+
+it will answer 
+
+    I heard twitch is playing up again
+
+Certain facts are locked against changing, but out of the over 1 million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
+
+As well as learning from **a *is* b** phrases, it will also learn from **"a was b"** or **"a likes b"**, etc.
+
+## Giving Sporks Amnesia (Making the bot forget a phrase)
+
+You can make Sporks forget a phrase with
+
+    @Sporks, forget <keyword-here>
+
+## Other Commands
+
+You can ask Sporks where he learned a phrase by asking: 
+
+    @Sporks, who told you about <keyword-here>?
+
+A status report can be obtained by asking the bot:
+
+    @Sporks status
+
+Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes.
