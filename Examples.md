@@ -1,5 +1,7 @@
 Here are some example scripts for use in channels. Feel free to directly paste these into the editor and play with them to see how they work.
 
+Remember that you don't need to copy and paste scripts into sporks, many scripts are available on [codebottle.io](https://codebottle.io) and can be downloaded directly into the bot
+
 ## A simple swearword detector
 
 ```js
