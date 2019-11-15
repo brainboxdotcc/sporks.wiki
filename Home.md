@@ -1,6 +1,15 @@
-Within the Sporks Dashboard, you can configure your channels to execute javascript, which will be run within a virtual environment. To get started with this feature please read the documentation below:
+Sporks is a chat bot for [Discord](https://discord.gg) which can learn phrases from within discord servers, and can respond when mentioned. You can also program your own custom responses into the bot as simple javascript. For more information on these functions of the bot please read the documentation below:
 
-## Contents
+# Contents
+
+## Chat and Learning Facilities
+
+* [[Teaching Sporks|Teaching-Sporks]]
+* [[Configuration|Configuration]]
+* [[Advanced Chat Commands|Advanced-Chat-Commands]]
+* [[Variable Replies|Variables]]
+
+## Scripting
 
 ### Non-Programmers, start here
 
