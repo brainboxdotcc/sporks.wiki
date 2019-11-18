@@ -91,3 +91,38 @@ When given both a key and a value as strings, the bot will save the value to a k
 When given a key as a string, attempts to load a value from the key/value store of the guild. If the key does not exist, an undefined value is returned.
 
 **There is a limit of 1024 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
+
+## get(url, callback_function_name_string)
+
+Retrieve a webpage via a HTTP GET request. The ``callback_function_name_string`` must be the name of a function defined in your script, and not an inline function, lambda, or similar. This is because in between you calling the get() function and the callback function, the entire state of the interpreter has been reset, so there is no position to call back to except by name. Here is an example of how to use this function:
+
+```get("https://www.google.com", "mycallback");
+
+function mycallback(data) {
+  debuglog("received", data);
+}```
+
+Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however CHANNEL_ID is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
+
+**Note that web requests will be made via an anonymised secure network to protect your discord and the bot's operation against attacks, so some services may block your request. If this is the case and these services are important for your script, you should proxy these requests via a system within your own control on your own server.**
+
+## post(url, postdata, callback_function_name_string)
+
+Retrieve a webpage via a HTTP POST request, including some post data in the form you choose. The ``callback_function_name_string`` must be the name of a function defined in your script, and not an inline function, lambda, or similar. This is because in between you calling the get() function and the callback function, the entire state of the interpreter has been reset, so there is no position to call back to except by name. Here is an example of how to use this function:
+
+```get("https://api.myservice.com/v1/endpoint",
+    JSON.stringify({"guess_what":"teapot","guess_where":"over there"}),
+    "mycallback"
+);
+
+function mycallback(data) {
+  create_message(CHANNEL_ID, "here's what i got back: ", data);
+}```
+
+Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however CHANNEL_ID is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
+
+**Note that web requests will be made via an anonymised secure network to protect your discord and the bot's operation against attacks, so some services may block your request. If this is the case and these services are important for your script, you should proxy these requests via a system within your own control on your own server.**
+
+#exit(status)
+
+Immediately ends the current script and yields back to the rest of the bot. This can be used in place of ``return`` at the top level of the script, as within the script at the top level you are not within a function and otherwise cannot end execution voluntarily.
