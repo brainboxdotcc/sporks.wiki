@@ -96,11 +96,11 @@ When given a key as a string, attempts to load a value from the key/value store 
 
 Retrieve a webpage via a HTTP GET request. The ``callback_function_name_string`` must be the name of a function defined in your script, and not an inline function, lambda, or similar. This is because in between you calling the get() function and the callback function, the entire state of the interpreter has been reset, so there is no position to call back to except by name. Here is an example of how to use this function:
 
-```get("https://www.google.com", "mycallback");
-
-function mycallback(data) {
-  debuglog("received", data);
-}```
+    get("https://www.google.com", "mycallback");
+    
+    function mycallback(data) {
+        debuglog("received", data);
+    }
 
 Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however CHANNEL_ID is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
 
@@ -110,14 +110,14 @@ Within the callback, the objects ``guild``, ``channel``, and ``author`` are not 
 
 Retrieve a webpage via a HTTP POST request, including some post data in the form you choose. The ``callback_function_name_string`` must be the name of a function defined in your script, and not an inline function, lambda, or similar. This is because in between you calling the get() function and the callback function, the entire state of the interpreter has been reset, so there is no position to call back to except by name. Here is an example of how to use this function:
 
-```get("https://api.myservice.com/v1/endpoint",
-    JSON.stringify({"guess_what":"teapot","guess_where":"over there"}),
-    "mycallback"
-);
-
-function mycallback(data) {
-  create_message(CHANNEL_ID, "here's what i got back: ", data);
-}```
+    get("https://api.myservice.com/v1/endpoint",
+        JSON.stringify({"guess_what":"teapot","guess_where":"over there"}),
+        "mycallback"
+    );
+    
+    function mycallback(data) {
+        create_message(CHANNEL_ID, "here's what i got back: ", data);
+    }
 
 Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however CHANNEL_ID is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
 
