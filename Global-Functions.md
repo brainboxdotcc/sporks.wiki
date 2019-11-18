@@ -106,6 +106,8 @@ Retrieve a webpage via a HTTP GET request. The ``callback_function_name_string``
 
 Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however ``CHANNEL_ID`` is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
 
+The callback will be passed the raw text returned from the remote web service as its single parameter.
+
 **Note that web requests will be made via an anonymised secure network to protect your discord and the bot's operation against attacks, so some services may block your request. If this is the case and these services are important for your script, you should proxy these requests via a system within your own control on your own server.**
 
 ## post(url, postdata, callback_function_name_string)
@@ -124,6 +126,8 @@ Retrieve a webpage via a HTTP POST request, including some post data in the form
 ```
 
 Within the callback, the objects ``guild``, ``channel``, and ``author`` are not defined, however ``CHANNEL_ID`` is and you can use find_channel on this to fetch channel information, or just message a channel directly as above. If you wish to save any other state, you should use the ``load()`` and ``save()`` functions.
+
+The callback will be passed the raw text returned from the remote web service as its single parameter.
 
 **Note that web requests will be made via an anonymised secure network to protect your discord and the bot's operation against attacks, so some services may block your request. If this is the case and these services are important for your script, you should proxy these requests via a system within your own control on your own server.**
 
