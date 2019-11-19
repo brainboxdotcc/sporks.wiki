@@ -11,4 +11,16 @@ All scripts you run within Sporks have the following limitations which are put i
 * Your script may only have one web request from ``get()`` or ``post()`` "in-flight" at any one time, and cannot raise a web request from within the callback of another web request. A web request's callback function runs within its own isolated virtual machine and cannot see other parts of the script it belongs to, but gets its own separate 10ms of execution time and 256kb of RAM which does not intrude on the quota of the main script that created the request by calling ``get()`` or ``post()``.
 * Web requests made via ``get()`` and ``post()`` will be made via the TOR network to protect the bot's systems and to protect your discord server with increased anonymity. It is not possible to make a direct request without use of TOR, this is transparent and built into the bot.
 
+## Web Request restrictions
+
+Web requests have the following further set of restrictions. Web requests are held in a queue, run in a separate process to the bot on a first come, first served basis. In the event of a restart of the shard or entire bot, any outstanding web requests will still be delivered to the scripts.
+
+* Total time limit for each web request: 5 seconds
+* Total time limit for connection to be established: 2 seconds
+* Total time limit for DNS lookups: 1
+* Number of DNS lookup attempts: 1
+* Maximum HTTP redirections per request: 3
+* Maximum download size, including headers: 1mb
+* Maximum upload size, including headers: 256k
+
 Upon reaching any of these limits the execution of the script event will stop at the point where the limit was breached, and a range error will be raised, which can be viewed on the dashboard.
