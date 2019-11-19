@@ -10,6 +10,12 @@ Actions are replies that the bot will do as if it was performing that action. Th
 
     @Sporks, hug me is <action> hugs <who>
 
+## Spoilers
+
+You can use the literal ``<s>`` to insert a | symbol, which can be used two in a row to insert a spoiler. For example:
+
+![A joke. Ha. Ha. Ha...](https://sporks.gg/images/sporks-joke.png)
+
 ## Showing a raw reply
 
 If you want the bot to tell you what is literally defined in the database for a fact you can type
