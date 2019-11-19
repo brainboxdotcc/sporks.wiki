@@ -14,6 +14,8 @@ The following functions are always available within the code of your javascript 
 |  [get](#get)()                               |
 |  [post](#post)()                             |
 |  [exit](#exit)()                             |
+|  [add_reaction](#add_reaction)()             |
+|  [delete_reaction](#delete_reaction)()       |
 
 ## debuglog
 ```js
@@ -185,3 +187,21 @@ exit(status)
 ```
 
 Immediately ends the current script and yields back to the rest of the bot. This can be used in place of ``return`` at the top level of the script, as within the script at the top level you are not within a function and otherwise cannot end execution voluntarily.
+
+## add_reaction
+```js
+add_reaction(channel_id, message_id, reaction_string)
+```
+
+Add a reaction to a message. The reaction string should be in the form ``:emojiname:snowflake-id``, e.g. ``:sporks_2019:646281600182648842``.
+
+Note that this can only currently remove reactions from messages the bot has sent due to the permissions of the bot not allowing management of other user's reactions as standard.
+
+## delete_reaction
+```js
+delete_reaction(channel_id, message_id, reaction_string)
+```
+
+Delete a reaction from a message. The reaction string should be in the form ``:emojiname:snowflake-id``, e.g. ``:sporks_2019:646281600182648842``.
+
+Note that this can only currently remove reactions from messages the bot has sent due to the permissions of the bot not allowing management of other user's reactions as standard.
