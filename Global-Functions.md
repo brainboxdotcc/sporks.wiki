@@ -11,6 +11,7 @@ The following functions are always available within the code of your javascript 
 |  [create_embed](#create_embed)()             |
 |  [save](#save)()                             |
 |  [load](#load)()                             |
+|  [delete](#delete)()                         |
 |  [get](#get)()                               |
 |  [post](#post)()                             |
 |  [exit](#exit)()                             |
@@ -135,6 +136,13 @@ load(key)
 When given a key as a string, attempts to load a value from the key/value store of the guild. If the key does not exist, an undefined value is returned.
 
 **There is a limit of 1024 maximum persistent keys that can be stored in the key/value store per guild, and a maximum size per value of 64 kilobytes.**
+
+## delete
+```js
+delete(key)
+```
+
+When given a key name as a string, attempts to delete that key name from the key/value store of the guild. If the key does not exist, this function has no effect.
 
 ## get
 ```js
