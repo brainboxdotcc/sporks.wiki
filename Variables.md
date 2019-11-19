@@ -11,5 +11,5 @@ The supported variables are:
 | ``<now>``                                       | the current date and time.                                                                                                      |
 | ``<list:(comma separated list)>`` | Select one response from a comma separated list, e.g. ``<list:apple,orange,pear>`` will return one of apple, orange or pear. Other variables may be values in the list.                                                                           |
 | ``<sequence>``                              | Returns the number of messages spoken by the user                                                         |
-| ``<s>`` | Insert a literal pipe symbol ("|") |
+| ``<s>`` | Insert a literal pipe symbol ("\|") |
 | ``<br>`` | Insert a line break |
