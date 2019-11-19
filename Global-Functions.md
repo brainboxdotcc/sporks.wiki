@@ -195,8 +195,6 @@ add_reaction(channel_id, message_id, reaction_string)
 
 Add a reaction to a message. The reaction string should be in the form ``:emojiname:snowflake-id``, e.g. ``:sporks_2019:646281600182648842``.
 
-Note that this can only currently add reactions to messages the bot has sent due to the permissions of the bot not allowing management of other user's reactions as standard.
-
 ## delete_reaction
 ```js
 delete_reaction(channel_id, message_id, reaction_string)
@@ -204,4 +202,4 @@ delete_reaction(channel_id, message_id, reaction_string)
 
 Delete a reaction from a message. The reaction string should be in the form ``:emojiname:snowflake-id``, e.g. ``:sporks_2019:646281600182648842``.
 
-Note that this can only currently remove reactions from messages the bot has sent due to the permissions of the bot not allowing management of other user's reactions as standard.
+Note that this can only currently remove reactions the bot itself set on messages due to the permissions of the bot not allowing management of other user's reactions as standard.
