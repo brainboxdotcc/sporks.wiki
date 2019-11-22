@@ -2,7 +2,7 @@
 
 # Service Status
 
-![Discord](https://img.shields.io/discord/537746810471448576?label=discord) ![Dashboard](https://img.shields.io/website?down_color=red&label=dashboard&url=https%3A%2F%2Fsporks.gg) ![Frontend](https://img.shields.io/uptimerobot/status/m783839388-6330727bef379018815558a4?label=frontend) ![Backend](https://img.shields.io/uptimerobot/status/m783839323-076cf6fcf6d447189eef61da?label=backend)
+[Status Page](https://status.sporks.gg)
 
 # Contents
 
@@ -29,3 +29,4 @@
 * [[Constants|Constants]]
 * [[Key-Value Database|Using-Key-Value-Load-Save]]
 * [[Example Scripts|Examples]]
+* [[Editor Shortcut Keys|Editor-Shortcut-Keys]]
