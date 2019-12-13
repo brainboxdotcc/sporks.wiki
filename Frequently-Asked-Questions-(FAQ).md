@@ -30,6 +30,10 @@ Yes, pull requests to this project are always welcome.
 
 The official way is simply upload them to [codebottle](https://codebottle.io) - once you have uploaded your script, tag it with the ``discord-sporks`` tag within codebottle's UI. This will allow Sporks to find the script and bring it up within the "Download Scripts" page. If you wanted, you could also create your own unofficial listing of scripts and share them via copy and paste.
 
+## If i vote for Sporks on a bot list site, what do I get?
+
+If you vote for Sporks on one of the many sites that support it,  you'll get a special role on the official support server which allows you access to voter-only text and high quality voice channels. More perks will follow at a later date.
+
 ## Why is sporks telling me to "make my own sandwich"?!
 
 An "embed" message telling you to make your own sandwich means that Sporks thinks you're issuing a command which is reserved only for the bot's developer and is used to reload modules, restart the bot, etc.
