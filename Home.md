@@ -1,4 +1,6 @@
-[Sporks](https://sporks.gg) is a chat bot for [Discord](https://discord.gg) and the original copy of this program hosted for your use, which can learn phrases from within discord servers, and can respond when mentioned. You can also program your own custom responses into the bot as simple JavasSript. For more information on these functions of the bot please read the documentation below:
+| | ***Welcome to the Sporks Bot Wiki!***           |
+|------|-----|
+| ![Sporks!](https://sporks.gg/images/sporks-adopt.png) | [Sporks](https://sporks.gg) is a chat bot for [Discord](https://discord.gg). Brainbox.cc host a copy of this bot for **public use for free** on Discord, which can learn phrases from within discord servers, and can respond when mentioned. You can also program your own custom responses into the bot as simple JavsScript. For more information on these functions of the bot please read the documentation below. If you just want to teach the bot new phrases, you should make sure to read the sections under 'Chat and Learning Facilities'. |
 
 # Service Status
 
