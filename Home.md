@@ -6,6 +6,8 @@
 
 # Contents
 
+* [[Frequently Asked Questions (FAQ)|Frequently-Asked-Questions-(FAQ)]]
+
 ## Chat and Learning Facilities
 
 * [[Teaching Sporks|Teaching-Sporks]]
