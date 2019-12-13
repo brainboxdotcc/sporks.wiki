@@ -4,7 +4,7 @@ The bot will learn from discord servers via declarative statements. e.g. if you 
 
     twitch is playing up again
 
-then Sporks will learn this and put it into his database, so that if someone else later on asks about twitch by stating,
+and sporks does not already know a response for 'twitch', then Sporks will learn this and put it into his database, so that if someone else later on asks about twitch by stating,
 
     @Sporks, twitch?
 
