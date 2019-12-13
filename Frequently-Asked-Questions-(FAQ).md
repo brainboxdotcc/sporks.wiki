@@ -17,3 +17,11 @@ Sporks is hosted on a dedicated server at OVH.
 ## Can i donate to the project?
 
 Yes, to do this you should sign up through our [patreon](https://patreon.com/brainboxdotcc) starting at only $1 a month.
+
+## Can i contribute to development of Sporks?
+
+Yes, pull requests to this project are always welcome.
+
+## How do i make my JavaScript scripts available for everyone to use in Sporks?
+
+The official way is simply upload them to [codebottle](https://codebottle.io) - once you have uploaded your script, tag it with the ``discord-sporks`` tag within codebottle's UI. This will allow Sporks to find the script and bring it up within the "Download Scripts" page. If you wanted, you could also create your own unofficial listing of scripts and share them via copy and paste.
