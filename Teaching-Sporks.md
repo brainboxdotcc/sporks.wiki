@@ -18,9 +18,11 @@ As well as learning from **a *is* b** phrases, it will also learn from **"a was 
 
 ## Giving Sporks Amnesia (Making the bot forget a phrase)
 
-You can make Sporks forget a phrase with
+If Sporks has already learned a response to a phrase or key word, he will not wipe the old response to learn a new one. To do this you must first make Sporks forget the old phrase. You can make Sporks forget a phrase with:
 
     @Sporks, forget <keyword-here>
+
+Sporks will then respond to confirm that he has forgotten the phrase.
 
 ## Other Commands
 
@@ -28,8 +30,10 @@ You can ask Sporks where he learned a phrase by asking:
 
     @Sporks, who told you about <keyword-here>?
 
+He will respond by letting you know who told you the phrase and when. Note that as Sporks is nearly 20 years old, some of the responses are extremely old and will be reflected in the times and dates shown here.
+
 A status report can be obtained by asking the bot:
 
     @Sporks status
 
-Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes.
+Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes. You can change the bot to responding to *all messages* on a channel by using the configuration settings via the [dashboard](https://sporks.gg).
