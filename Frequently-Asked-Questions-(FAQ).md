@@ -4,7 +4,7 @@ Not at present. Because Sporks relies on being able to look at the structure of 
 
 ## Where do i report offensive or abusive phrases stored in the bot?
 
-Much like wikipedia, Sporks is effectively community moderated, and as anyone has access to add abusive phrases (and there will always be bad actors that do such things) anyone also has access to *remove* these abusive phrases too, so simply tell Sporks to forget the offending information, and it's gone forever. However, if there is continued abuse of the service, and you feel unable to do anything or victimised, approach us on the [official discord server](https://discord.gg/brainbox) and we will be happy to assist you in taking more punitive action against abuse. 
+Much like Wikipedia, Sporks is very effectively community moderated, and as anyone has access to add abusive phrases (and there will always be bad actors that do such things) anyone also has access to *remove* these abusive phrases too, so simply tell Sporks to forget the offending information, and it's gone forever. However, if there is continued abuse of the service, and you feel unable to do anything or victimised, approach us on the [official discord server](https://discord.gg/brainbox) and we will be happy to assist you in taking more punitive action against abuse. 
 
 ## Can i add responses that are only for my own server?
 
