@@ -29,3 +29,7 @@ Yes, pull requests to this project are always welcome.
 ## How do i make my JavaScript scripts available for everyone to use in Sporks?
 
 The official way is simply upload them to [codebottle](https://codebottle.io) - once you have uploaded your script, tag it with the ``discord-sporks`` tag within codebottle's UI. This will allow Sporks to find the script and bring it up within the "Download Scripts" page. If you wanted, you could also create your own unofficial listing of scripts and share them via copy and paste.
+
+## Why is sporks telling me to "make my own sandwich"?!
+
+An "embed" message telling you to make your own sandwich means that Sporks thinks you're issuing a command which is reserved only for the bot's developer and is used to reload modules, restart the bot, etc.
