@@ -1,3 +1,11 @@
+|Table of Contents                             |
+|----------------------------------------------|
+|  [Configuration](#Configuration)                     |
+|  [Enabling talkative mode](#Enabling-talkative-mode)                   |
+|  [Enabling or disabling learning mode](#Enabling-or-disabling-learning-mode)           |
+|  [Ignoring users](#Ignoring-users)             |
+|  [Using the dashboard](#Using-the-dashboard)           |
+
 ## Configuration
 Users with the manage messages permission on channel can configure channel-specific bot settings. For help on these settings, type
 
