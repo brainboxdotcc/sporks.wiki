@@ -44,7 +44,7 @@ You can also use the ``<list>`` keyword to define multiple random choices in one
 
 ## Embeds
 
-It is possible to teach sporks an embed, which is a rich format text block which is usually only available to bots. To create an embed, you should teach it sporks as JSON, prefixed with the ``<embed>`` keyword. For example:
+It is possible to teach Sporks an **embed**, which is a rich format text block which is usually only available to bots. To create an embed, you should teach it sporks as JSON, prefixed with the ``<embed>`` keyword. For example:
 
 ![Defining an embed fact](https://sporks.gg/images/sporks_embed_0.jpg)
 
