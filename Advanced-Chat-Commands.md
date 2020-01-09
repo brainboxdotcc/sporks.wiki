@@ -7,6 +7,7 @@
 |  [Showing a raw reply](#Showing-a-raw-reply)             |
 |  [Random selection of multiple choices](#Random-selection-of-multiple-choices)           |
 |  [Embeds](#Embeds)           |
+|  [Aliases](#Aliases)           |
 
 ## Literal replies
 
@@ -57,3 +58,12 @@ If there are errors in your embed, when you ask Sporks about the keyword, you wi
 ![Defining an embed fact](https://sporks.gg/images/sporks_embed_2.jpg)
 
 There are many ways to create an embed as JSON easily and interactively, I recommend many of the free online builders such as [this one, the leovoel embed visualiser](https://leovoel.github.io/embed-visualizer/).
+
+## Aliases
+
+It is possible to make one response an alias of another response. If you do this, Sporks will use the value of the response as the keyword to find the actual value: For example:
+
+    @Sporks apple is <reply> a red fruit
+    @Sporks red fruit is <alias> apple
+
+Note that it is not possible to chain aliases, or create loops. An alias may only directly reference another non-alias, if you reference an alias to another alias, the raw value will be shown instead, breaking the chain.
