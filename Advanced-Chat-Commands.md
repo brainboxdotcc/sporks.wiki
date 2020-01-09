@@ -34,9 +34,9 @@ If you want the bot to tell you what is literally defined in the database for a 
 
 ## Random selection of multiple choices
 
-Within any response, you can use the text <nick> to represent the nickname of the person who is talking to the bot (this will not be a mention when the bot replies!) and you can separate multiple responses with a pipe symbol "|" and the bot will pick one at random when responding. for example:
+Within any response, you can separate multiple responses with a pipe symbol "|" and the bot will pick one at random when responding. for example:
 
-    @Sporks, roll a dice is <reply>one|<reply>two|<reply>three|<reply>four|<reply>five|<reply>six
+    @Sporks, pick a city is <reply>London|<reply>Paris|<reply>New York|<reply>Sydney|<reply>Cape Town|<reply>Los Angeles
 
 You can also use the ``<list>`` keyword to define multiple random choices in one response, for example:
 
