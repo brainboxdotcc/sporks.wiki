@@ -1,3 +1,9 @@
+|Table of Contents                             |
+|----------------------------------------------|
+|  [Teaching Sporks a new Phrase](#Teaching-Sporks-a-new-Phrase)                     |
+|  [Making the bot forget a phrase](#Making-the-bot-forget-a-phrase)                   |
+|  [Other Commands](#Other-Commands)           |
+
 ## Teaching Sporks a new Phrase
 
 The bot will learn from discord servers via declarative statements. e.g. if you say 
