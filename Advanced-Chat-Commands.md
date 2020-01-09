@@ -12,7 +12,7 @@
 
 If you want Sporks to literally say some text, rather than reformatting it, you can for example type: 
 
-    @Sporks, twitch is <reply> twitch is a streaming service.
+    @Sporks, twitch is <reply> stop watching WoW streams and get back to work.
 
 ## Actions
 
