@@ -1,3 +1,13 @@
+
+|Table of Contents                             |
+|----------------------------------------------|
+|  [Literal replies](#Literal-replies)                     |
+|  [Actions](#Actions)                   |
+|  [Spoilers](#Spoilers)           |
+|  [Showing a raw reply](#Showing-a-raw-reply)             |
+|  [Random selection of multiple choices](#Random-selection-of-multiple-choices)           |
+|  [Embeds](#Embeds)           |
+
 ## Literal replies
 
 If you want Sporks to literally say some text, rather than reformatting it, you can for example type: 
@@ -27,6 +37,10 @@ If you want the bot to tell you what is literally defined in the database for a 
 Within any response, you can use the text <nick> to represent the nickname of the person who is talking to the bot (this will not be a mention when the bot replies!) and you can separate multiple responses with a pipe symbol "|" and the bot will pick one at random when responding. for example:
 
     @Sporks, roll a dice is <reply>one|<reply>two|<reply>three|<reply>four|<reply>five|<reply>six
+
+You can also use the ``<list>`` keyword to define multiple random choices in one response, for example:
+
+    @Sporks, fruit is <reply> I want a <list:red,blue,green,purple> <list:banana,aubergine,apple,strawberry>!
 
 ## Embeds
 
