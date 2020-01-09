@@ -27,3 +27,19 @@ If you want the bot to tell you what is literally defined in the database for a 
 Within any response, you can use the text <nick> to represent the nickname of the person who is talking to the bot (this will not be a mention when the bot replies!) and you can separate multiple responses with a pipe symbol "|" and the bot will pick one at random when responding. for example:
 
     @Sporks, roll a dice is <reply>one|<reply>two|<reply>three|<reply>four|<reply>five|<reply>six
+
+## Embeds
+
+It is possible to teach sporks an embed, which is a rich format text block which is usually only available to bots. To create an embed, you should teach it sporks as JSON, prefixed with the ``<embed>`` keyword. For example:
+
+![Defining an embed fact](https://sporks.gg/images/sporks_embed_0.jpg)
+
+This will teach Sporks the embed:
+
+![Defining an embed fact](https://sporks.gg/images/sporks_embed_1.jpg)
+
+If there are errors in your embed, when you ask Sporks about the keyword, you will instead get an error report:
+
+![Defining an embed fact](https://sporks.gg/images/sporks_embed_2.jpg)
+
+There are many ways to create an embed as JSON easily and interactively, I recommend many of the free online builders such as [this one, the leovoel embed visualiser](https://leovoel.github.io/embed-visualizer/).
