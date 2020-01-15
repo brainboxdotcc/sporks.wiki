@@ -8,6 +8,7 @@
 |  [Random selection of multiple choices](#Random-selection-of-multiple-choices)           |
 |  [Embeds](#Embeds)           |
 |  [Aliases](#Aliases)           |
+|  [Keywords which contain 'is', etc.](#Separating_Keywords_And_Response)           |
 
 ## Literal replies
 
@@ -67,3 +68,9 @@ It is possible to make one response an alias of another response. If you do this
     @Sporks red fruit is <alias> apple
 
 Note that it is not possible to chain aliases, or create loops. An alias may only directly reference another non-alias, if you reference an alias to another alias, the raw value will be shown instead, breaking the chain.
+
+## Separating Keywords And Response
+
+Sometimes, you might want to teach Sporks a phrase that contains for example the word 'is' in the keyword part. If you want to do this you must make clear to Sporks where the keyword ends and the response begins. Do this by placing ``=`` symbols around the pivot word, for example, if you wanted Sporks to answer to the keyword "``is is``":
+
+![Pivot Point in Response](https://sporks.gg/images/sporks_pivot.png)
