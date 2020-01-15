@@ -1,6 +1,7 @@
 |Table of Contents                             |
 |----------------------------------------------|
 |  [Teaching Sporks a new Phrase](#Teaching-Sporks-a-new-Phrase)                     |
+|  [Adding to an existing phrase](#Adding-to-an-existing-phrase)                     |
 |  [Making the bot forget a phrase](#Making-the-bot-forget-a-phrase)                   |
 |  [Other Commands](#Other-Commands)           |
 |  [Words Sporks Recognises](#Words-Sporks-Recognises)           |
@@ -19,9 +20,15 @@ it will answer
 
     I heard twitch is playing up again
 
-Certain facts are locked against changing, but out of the over 1 million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
+Certain facts are locked against changing, but out of the over four million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
 
 As well as learning from **a *is* b** phrases, it will also learn from "``a was b``" and many others. For a full list of which phrases Sporks will recognise, see [Words Sporks Recognises](#Words-Sporks-Recognises).
+
+## Adding to an existing phrase
+
+You can teach Sporks additional information about an existing phrase by saying that something is "also", "too" or "as well". For example:
+
+![Adding additional data to a response](https://sporks.gg/images/sporks_additional.png)
 
 ## Giving Sporks Amnesia (Making the bot forget a phrase)
 
