@@ -32,7 +32,11 @@ You can use the literal ``<s>`` to insert a | symbol, which can be used two in a
 
 If you want the bot to tell you what is literally defined in the database for a fact you can type
 
-    @Sporks literal <keyword-here>
+    @Sporks literal <phrase-here>
+
+You will be shown the definition of the phrase, as an embed if it is small enough, otherwise as text:
+
+![](https://sporks.gg/images/sporks_literal.png)
 
 ## Random selection of multiple choices
 
