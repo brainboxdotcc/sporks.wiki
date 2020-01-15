@@ -8,7 +8,7 @@
 |  [Random selection of multiple choices](#Random-selection-of-multiple-choices)           |
 |  [Embeds](#Embeds)           |
 |  [Aliases](#Aliases)           |
-|  [Keywords which contain 'is', etc.](#Separating_Keywords_And_Response)           |
+|  [Keywords which contain 'is', etc.](#separating-keywords-and-response)           |
 
 ## Literal replies
 
