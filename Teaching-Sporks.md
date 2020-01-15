@@ -21,7 +21,7 @@ it will answer
 
 Certain facts are locked against changing, but out of the over 1 million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
 
-As well as learning from **a *is* b** phrases, it will also learn from **"a was b"** or **"a likes b"**, etc.
+As well as learning from **a *is* b** phrases, it will also learn from "``a was b``" and many others. For a full list of which phrases Sporks will recognise, see "[Words Sporks Recognises)(#Words-Sporks-Recognises)".
 
 ## Giving Sporks Amnesia (Making the bot forget a phrase)
 
