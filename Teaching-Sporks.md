@@ -3,6 +3,7 @@
 |  [Teaching Sporks a new Phrase](#Teaching-Sporks-a-new-Phrase)                     |
 |  [Making the bot forget a phrase](#Making-the-bot-forget-a-phrase)                   |
 |  [Other Commands](#Other-Commands)           |
+|  [Words Sporks Recognises](#Words-Sporks-Recognises)           |
 
 ## Teaching Sporks a new Phrase
 
@@ -43,3 +44,23 @@ A status report can be obtained by asking the bot:
     @Sporks status
 
 Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes. You can change the bot to responding to *all messages* on a channel by using the configuration settings via the [dashboard](https://sporks.gg).
+
+## Words Sporks Recognises
+
+The following list of phrase patterns are recognised by Sporks. If Sporks sees a sentence following any of these patterns he will learn from it.
+
+Where an alias is listed, this is also accepted as an alternate spelling.
+
+|Phrase Pattern | Example   | Aliases |
+|---------------|-----------|---------|
+| ``<keyword>`` is ``<phrase>`` | My keyboard is broken | |
+| ``<keyword>`` are ``<phrase>`` | They are on their way | r |
+| ``<keyword>`` was ``<phrase>`` | My friend was going out | |
+| ``<keyword>`` aren't ``<phrase>`` | Those aren't right | arent |
+| ``<keyword>`` can ``<phrase>`` | My dad can lift a car! | |
+| ``<keyword>`` can't ``<phrase>`` | He can't do that, don't be silly | cant |
+| ``<keyword>`` will ``<phrase>`` | @Brain will do that later | |
+| ``<keyword>`` has ``<phrase>`` | My license has expired :( | |
+| ``<keyword>`` had ``<phrase>`` | I just had to do it | |
+| ``<keyword>`` might ``<phrase>`` | We might go later | |
+| ``<keyword>`` may ``<phrase>`` | Support may just be able to help you | |
