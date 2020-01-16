@@ -12,7 +12,7 @@ The bot will learn from discord servers via declarative statements. e.g. if you 
 
     brain is extremely smart
 
-and sporks does not already know a response for 'brain', then Sporks will learn this and put it into his database, so that if someone else later on asks about brain by stating,
+and Sporks does not already know a response for 'brain', then Sporks will learn this and put it into his database, so that if someone else later on asks about brain by stating,
 
     @Sporks, brain
 
