@@ -10,19 +10,19 @@
 
 The bot will learn from discord servers via declarative statements. e.g. if you say 
 
-    twitch is playing up again
+    brain is extremely smart
 
-and sporks does not already know a response for 'twitch', then Sporks will learn this and put it into his database, so that if someone else later on asks about twitch by stating,
+and sporks does not already know a response for 'brain', then Sporks will learn this and put it into his database, so that if someone else later on asks about brain by stating,
 
-    @Sporks, twitch?
+    @Sporks, brain
 
 it will answer 
 
-    I heard twitch is playing up again
+    I heard brain is like, extremely smart
 
 Certain facts are locked against changing, but out of the over four million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
 
-As well as learning from **a *is* b** phrases, it will also learn from "``a was b``" and many others. For a full list of which phrases Sporks will recognise, see [Words Sporks Recognises](#Words-Sporks-Recognises).
+As well as learning from "``a is b``" phrases, it will also learn from "``a was b``" and many others. For a full list of which phrases Sporks will recognise, see [Words Sporks Recognises](#Words-Sporks-Recognises).
 
 ## Adding to an existing phrase
 
