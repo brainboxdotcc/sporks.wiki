@@ -7,21 +7,19 @@
 |  [Using the dashboard](#Using-the-dashboard)           |
 
 ## Configuration
-Users with the manage messages permission on channel can configure channel-specific bot settings. For help on these settings, type
+Users with the manage messages permission on channel, or server owners can configure channel-specific bot settings. All such settings are documented on this page. You can view the settings for a channel using ``@Sporks config show`` as shown below:
 
-    @Sporks help config
+![@Sporks config show](https://sporks.gg/images/sporks_config_show.png)
 
 ### Enabling talkative mode
 
-When in talkative mode, the bot will reply to all channel messages it has a response for, regardless of if it is mentioned by a user. This is off by default, as many users will not want this feature. To enable or disable it type:
+When in talkative mode, the bot will reply to all channel messages it has a response for, regardless of if it is mentioned by a user. This is off by default, as many users will not want this feature. To enable it type:
 
-    @Sporks config set talkative on
+![@Sporks config set talkative on](https://sporks.gg/images/sporks_talkative_on.png)
 
-to enable the feature, or
+or, to disable talkative mode:
 
-    @Sporks config set talkative off
-
-to disable it.
+![@Sporks config set talkative off](https://sporks.gg/images/sporks_talkative_off.png)
 
 #### Warning!
 
@@ -32,13 +30,13 @@ If you enable *talkative mode*, you are configuring the bot to explicitly not fo
 
 By default, Sporks will learn from all channels on your servers. For privacy you may decide you don't want the bot to learn on specific channels, to do this, run the following commands from within the channel in question:
 
-    @Sporks config set learn on
+![@Sporks config set learn off](https://sporks.gg/images/sporks_learn_off.png)
 
-to enable learning (the default) or,
+or to enable learning for a channel (the default), do:
 
-    @Sporks config set learn off
+![@Sporks config set learn on](https://sporks.gg/images/sporks_learn_on.png)
 
-to disable learning. Note that if learning is disabled the bot can still respond to facts it already knows when addressed.
+Note that if learning is disabled the bot can still respond to facts it already knows when addressed.
 
 ### Ignoring users
 
