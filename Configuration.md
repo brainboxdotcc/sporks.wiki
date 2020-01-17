@@ -22,10 +22,11 @@ or, to disable talkative mode:
 
 ![@Sporks config set talkative off](https://sporks.gg/images/sporks_talkative_off.png)
 
-#### Warning!
 
-If you enable *talkative mode*, you are configuring the bot to explicitly not follow the expected [best practices for Discord bots](https://github.com/meew0/discord-bot-best-practices#best-practices-for-discord-bots). You may encounter unexpected side effects, annoy your users making them quit, or cause the end of the world.
-**You have been warned!!!**
+
+| ![BIG FAT WARNING](https://sporks.gg/images/warning.png) | If you enable *talkative mode*, you are configuring the bot to explicitly not follow the expected [best practices for Discord bots](https://github.com/meew0/discord-bot-best-practices#best-practices-for-discord-bots). You may encounter unexpected side effects, annoy your users making them quit, or perhaps even cause the end of the world. You have been warned!!! |
+|-|-|
+
 
 ### Enabling or disabling learning mode
 
