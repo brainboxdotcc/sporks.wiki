@@ -30,11 +30,11 @@ You can teach Sporks additional information about an existing phrase by saying t
 
 ## Giving Sporks Amnesia (Making the bot forget a phrase)
 
-If Sporks has already learned a response to a phrase or key word, he will not wipe the old response to learn a new one. To do this you must first make Sporks forget the old phrase. You can make Sporks forget a phrase with:
+If Sporks has already learned a response to a phrase or key word, he will not wipe the old response to learn a new one. To do this you must first make Sporks forget the old phrase. You can make Sporks forget any phrase, as shown below:
 
-    @Sporks, forget <keyword-here>
+![Making sporks forget a phrase](https://sporks.gg/images/sporks_forget.png)
 
-Sporks will then respond to confirm that he has forgotten the phrase.
+Sporks will then respond to confirm that he has forgotten the phrase, unless the phrase is locked by the bot owner.
 
 ## Other Commands
 
