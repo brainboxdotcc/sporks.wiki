@@ -2,7 +2,7 @@
 |----------------------------------------------|
 |  [Teaching Sporks a new Phrase](#Teaching-Sporks-a-new-Phrase)                     |
 |  [Adding to an existing phrase](#Adding-to-an-existing-phrase)                     |
-|  [Making the bot forget a phrase](#Making-the-bot-forget-a-phrase)                   |
+|  [Making the bot forget a phrase](#Giving-sporks-amnesia-making-the-bot-forget-a-phrase)                   |
 |  [Other Commands](#Other-Commands)           |
 |  [Words Sporks Recognises](#Words-Sporks-Recognises)           |
 
