@@ -8,19 +8,17 @@
 
 ## Teaching Sporks a new Phrase
 
-The bot will learn from discord servers via declarative statements. e.g. if you say 
+The bot will learn from discord servers via declarative statements. For example: 
 
-    brain is extremely smart
+![Defining a fact](https://sporks.gg/images/sporks_define_fact.png)
 
-and Sporks does not already know a response for 'brain', then Sporks will learn this and put it into his database, so that if someone else later on asks about brain by stating,
+If Sporks does not already know a response for 'demonstrating', then Sporks will learn this and put it into his database, so that if someone else later on asks about demonstrating, it will answer:
 
-    @Sporks, brain
+![Querying a fact](https://sporks.gg/images/sporks_query_fact.png)
 
-it will answer 
+Certain facts are locked against changing, but out of the over four million facts in the database the number locked is in single figures, so you are unlikely to encounter many:
 
-    I heard brain is like, extremely smart
-
-Certain facts are locked against changing, but out of the over four million facts in the database the number locked is in single figures, so you are unlikely to encounter many.
+![Failing to define a fact](https://sporks.gg/images/sporks_redefine_fail.png)
 
 As well as learning from "``a is b``" phrases, it will also learn from "``a was b``" and many others. For a full list of which phrases Sporks will recognise, see [Words Sporks Recognises](#Words-Sporks-Recognises).
 
