@@ -6,7 +6,8 @@
 |  [Ignoring users](#Ignoring-users)             |
 |  [Using the dashboard](#Using-the-dashboard)           |
 
-## Configuration
+## Configuring the bot through Discord
+
 Users with the manage messages permission on channel, or server owners can configure channel-specific bot settings. All such settings are documented on this page. You can view the settings for a channel using ``@Sporks config show`` as shown below:
 
 ![@Sporks config show](https://sporks.gg/images/sporks_config_show.png)
@@ -40,19 +41,28 @@ Note that if learning is disabled the bot can still respond to facts it already 
 
 ### Ignoring users
 
-Each channel has an ignore list of users. You can add to, show and remove this list using @Sporks config ignore. To add a user to the ignore list:
+Each channel has an ignore list of users. You can add to, show and remove this list using ``@Sporks config ignore``. To add a user to the ignore list:
 
-    @Sporks config ignore add @username
+![@Sporks config ignore add @username](https://sporks.gg/images/sporks_ignore_add.png)
 
-To remove a user:
+And, to remove a user:
 
-    @Sporks ignore del @username
+![@Sporks config ignore del @username](https://sporks.gg/images/sporks_ignore_del.png)
+
 If you wish to list the current entries in the list, simply issue the following command:
 
-    @Sporks config ignore list
+![@Sporks config ignore list](https://sporks.gg/images/sporks_ignore_list.png)
 
-Users on the ignore list are completely ignored, this also includes any scripts you may be running on your bot. You don't need to add other bots to this list, as all other bots are ignored as standard and this can't be changed by a server owner.
+Users on the ignore list are completely ignored, this also includes any scripts you may be running on your bot and **even the ability to execute the ignore command**. This means if you ignore yourself by accident you can only [remove that ignore by using the bot's web dashboard](https://sporks.gg/). Note that you don't need to add bots to this list, as all other bots and webhooks are ignored as standard and this can't be overridden.
 
 ## Using the dashboard
 
-You can also configure any of these settings via the [fully featured web dashboard](https://sporks.gg/).
+You can also configure any of these settings via the [fully featured web dashboard](https://sporks.gg/). If you have accidentally added an ignore entry for yourself, this is the easiest way to remove the ignore entry so you may use the bot again. To edit the settings for a channel, simply select them from the drop-down list:
+
+![Dashboard channel selection](https://sporks.gg/images/sporks_dashboard_edit_settings.png)
+
+Once you have done this, change the settings as required:
+
+![Dashboard settings editing](https://sporks.gg/images/sporks_dashboard_edit_settings_2.png)
+
+Changes will take effect on discord immediately.
