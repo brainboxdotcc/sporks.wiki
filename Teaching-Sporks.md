@@ -58,7 +58,7 @@ This will show a status report like the one below:
 
 ![An example status report](https://sporks.gg/images/sporks_status.png)
 
-Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes. You can change the bot to responding to *all messages* on a channel by using the configuration settings via the [dashboard](https://sporks.gg).
+Note that Sporks will only talk on channels, and not in private message, and will only respond when mentioned, although it will silently learn all it observes. You can change the bot to responding to *all messages* on a channel by using the configuration settings via the [config set talkative command](Configuration#Enabling-talkative-mode) or alternatively  [dashboard](https://sporks.gg).
 
 ## Words Sporks Recognises
 
