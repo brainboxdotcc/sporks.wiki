@@ -25,7 +25,7 @@ to disable it.
 
 #### Warning!
 
-If you enable *talkative mode*, you are configuring the bot to explicitly not follow discord's best practices for bots. You may encounter unexpected side effects, annoy your users, or cause the end of the world.
+If you enable *talkative mode*, you are configuring the bot to explicitly not follow the expected [best practices for bots](https://github.com/meew0/discord-bot-best-practices). You may encounter unexpected side effects, annoy your users, or cause the end of the world.
 **You have been warned!!!**
 
 ### Enabling or disabling learning mode
