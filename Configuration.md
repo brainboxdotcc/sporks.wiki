@@ -23,6 +23,11 @@ to enable the feature, or
 
 to disable it.
 
+#### Warning!
+
+If you enable *talkative mode*, you are configuring the bot to explicitly not follow discord's best practices for bots. You may encounter unexpected side effects, annoy your users, or cause the end of the world.
+**You have been warned!!!**
+
 ### Enabling or disabling learning mode
 
 By default, Sporks will learn from all channels on your servers. For privacy you may decide you don't want the bot to learn on specific channels, to do this, run the following commands from within the channel in question:
