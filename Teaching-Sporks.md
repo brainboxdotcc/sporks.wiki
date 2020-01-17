@@ -40,11 +40,17 @@ Sporks will then respond to confirm that he has forgotten the phrase.
 
 ## Other Commands
 
-You can ask Sporks where he learned a phrase by asking: 
+### Finding out how sporks learned a phrase
+
+You can ask Sporks where and how he learned a phrase by asking: 
 
     @Sporks, who told you about <keyword-here>?
 
-He will respond by letting you know who told you the phrase and when. Note that as Sporks is nearly 20 years old, some of the responses are extremely old and will be reflected in the times and dates shown here.
+He will respond by letting you know who told you the phrase and when. Note that as Sporks is nearly 20 years old, some of the responses are extremely old and will be reflected in the times and dates shown here. For example:
+
+![Fact info for 'hi'](https://sporks.gg/images/sporks_factinfo.png)
+
+### Showing a status report
 
 A status report can be obtained by asking the bot:
 
