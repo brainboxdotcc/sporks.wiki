@@ -49,3 +49,7 @@ Sporks has learned from many sources, mainly IRC, on the [ChatSpike](https://www
 ## Can I add bulk information to Sporks such as literature, or my own logs?
 
 You can't do this yourself, but please do get in touch via the [official discord](https://discord.gg/brainbox) and i'd be happy to feed this information into Sporks for you.
+
+## Where do i report security issues regarding the bot, or its data?
+
+Please send me a DM on discord (Brain#0001). You may need to join the [official discord server](https://discord.gg/brainbox) too. All security issues are dealt with as a matter of priority, and in strictest confidence.
