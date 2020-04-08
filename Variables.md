@@ -6,10 +6,12 @@ The supported variables are:
 |--------------------------------------|----------------------------------------------------------------------------------------------------|
 | ``<who>``                                      | the nickname (not as a mention) of the user talking to the bot.                                         |
 | ``<me>``                                         | the bot's current nickname.                                                                                                    |
-| ``<random>``                                 | the nickname (not as a mention) of a *random* user on the current discord server. ![Random response](https://sporks.gg/images/sporks-random-response.png)    |
+| ``<random>``                                 | the nickname (not as a mention) of a *random* user on the current discord server. *    |
 | ``<date>``                                       | the date the bot learned the fact it is responding with                                                      |
 | ``<now>``                                       | the current date and time.                                                                                                      |
 | ``<list:(comma separated list)>`` | Select one response from a comma separated list, e.g. ``<list:apple,orange,pear>`` will return one of apple, orange or pear. Other variables may be values in the list.                                                                           |
 | ``<sequence>``                              | Returns the number of messages spoken by the user                                                         |
 | ``<s>`` | Insert a literal pipe symbol ("\|") |
 | ``<br>`` | Insert a line break |
+
+* ![Random response](https://sporks.gg/images/sporks-random-response.png)
