@@ -26,8 +26,8 @@ To contribute a script to the script repository, join our [official server](http
 
 ![Uploading and contributing scripts to the repository](https://sporks.gg/images/script_download_4_N.png)
 
-You can contribute a script to codebottle.io [using your Github account](https://codebottle.io/signup). Any correctly tagged scripts will instantly be available in the bot's script browser. If you want to offer any support for your script, remember to put your discord details (e.g. an invite to a server) within your script's description.
+Anybody can contribute a script to the repository with nothing but a discord account so long a you are not muted, banned, or otherwise restricted from accessing our support server. If you want to offer any support for your script, remember to put your discord details (e.g. an invite to a server) within your script's description.
 
-Remember to check that your script runs and is usable before you submit it to codebottle.io! This is a completely community run system, which succeeds or fails based upon the contributions from you, script developers!
+Remember to check that your script runs and is usable before you submit it to the repository! This is a completely community run system, which succeeds or fails based upon the contributions from you, script developers!
 
 **Have fun!**
