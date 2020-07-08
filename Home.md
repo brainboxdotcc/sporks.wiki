@@ -19,7 +19,7 @@
 
 ### Non-Programmers, start here
 
-* [[Downloading and browsing scripts|Downloading-scripts-from-codebottle.io-into-Sporks]]
+* [[Downloading and browsing scripts|Downloading-scripts-from-the-community-repository-into-Sporks]]
 * [[Help and support|Help-And-Support]]
 
 ### Programmers, start here
